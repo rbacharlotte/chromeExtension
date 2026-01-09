@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Disguiser",
+  "version": "1.0",
+  "description": "Disguise your tabs with a new title and favicon.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Disguise Tab"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [{
+    "resources": ["favicon.png"],
+    "matches": ["<all_urls>"]
+  }]
+}
